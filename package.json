@@ -1,0 +1,31 @@
+{
+  "name": "conway-sandbox",
+  "private": true,
+  "version": "0.8.0",
+  "type": "module",
+  "description": "A mobile-friendly Conway\u0027s Game of Life sandbox for creating, recording, and sharing simulations.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:performance": "node scripts/benchmark.mjs",
+    "test:release": "node scripts/release-check.mjs",
+    "lint": "eslint .",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "validate": "npm run lint \u0026\u0026 npm run format:check \u0026\u0026 npm run test \u0026\u0026 npm run test:release \u0026\u0026 npm run build"
+  },
+  "engines": {
+    "node": "\u003e=20.19.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.7.0",
+    "globals": "^17.7.0",
+    "prettier": "3.9.6",
+    "vite": "^8.1.5",
+    "vitest": "^4.1.10"
+  }
+}
